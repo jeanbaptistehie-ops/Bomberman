@@ -3,14 +3,7 @@ package fr.univartois.butinfo.ihm.model;
 import javafx.beans.property.BooleanProperty;
 import javafx.beans.property.SimpleBooleanProperty;
 
-/**
- * La classe AbstractBomb est la classe parente de toutes les bombes que le joueur peut
- * déposer sur la map.
- *
- * @author Romain Wallon
- *
- * @version 0.1.0
- */
+
 public abstract class AbstractBomb {
 
     /**
